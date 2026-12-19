@@ -29,7 +29,6 @@ The Flask application is containerized using Docker and deployed on EC2 instance
 | Amazon RDS | Managed relational database service |
 | AWS IAM | Manages access permissions |
 | AWS Systems Manager | Enables secure instance management |
-| Amazon CloudWatch | Monitoring and logging |
 
 ## Network Architecture
 
@@ -74,40 +73,59 @@ The Flask application is containerized using Docker and deployed on EC2 instance
 
 ### 1. VPC and subnet configuration.
 
-  ![VPC](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/01.vpc-created.png)
-  ![subnet](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/02.subnets-created.png)
 
-### 1. Route Table Configuration
+  ![VPC](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/01.vpc-created.png)
+  
+  ![subnet](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/02.subnets-created.png)
+  
+
+### 2. Route Table Configuration
+
 
 ![Public Route Table Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/4.Route-tables/01.public-route-table.png)
+
 ![Privat-app Route Table Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/4.Route-tables/02-private-app-route-table.png)
+
 ![Private-db Route Table Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/4.Route-tables/03-private-db-route-table.png)
 
-### 2. NAT Gateway and Internet Gateway
+### 3. NAT Gateway and Internet Gateway
+
 
 ![NAT Gateway](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/05.nat-gateway.png)
 
 ![Internet Gateway](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/03.internet-gateway.png)
 
-### 3. Security Group Configuration
 
-![Security Group Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/6.Security-groups/1.app-security-group.png)
-![Security Group Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/6.Security-groups/2.alb-security-group.png)
-![Security Group Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/6.Security-groups/3.rds-security-group.png)
+### 4. Security Group Configuration
 
-### 4. EC2 Instances
+
+![APP-Security Group Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/6.Security-groups/1.app-security-group.png)
+
+![ALB-Security Group Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/6.Security-groups/2.alb-security-group.png)
+
+![RDS-Security Group Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/6.Security-groups/3.rds-security-group.png)
+
+
+### 5. EC2 Instances
+
 
 ![EC2 Instances](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/11.Running-ec2-instances.png)
 
-### 5. Application Load Balancer
+
+### 6. Application Load Balancer
+
 
 ![Application Load Balancer](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/8.application-loadBL.png)
 
-### 6. Auto Scaling Group
+
+### 7. Auto Scaling Group
+
 
 ![Auto Scaling Group](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/10.auto-scaling-group.png)
 
-### 7. Successful Application Access
+
+### 8. Successful Application Access
+
 
 ![Application Running Successfully](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/14.application-output.png)  
 
