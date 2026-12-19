@@ -74,18 +74,22 @@ The Flask application is containerized using Docker and deployed on EC2 instance
 The `screenshots/` directory contains implementation and testing screenshots, including:
 
 - VPC and subnet configuration.
-  https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/01.vpc-created.png
-  https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/02.subnets-created.png
+
+  aws-three-tier-application/screenshots/4.Route-tables/01.public-route-table.png
+  
 - Route table configuration.
   
+  
 - NAT Gateway and Internet Gateway.
-  https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/05.nat-gateway.png
-   https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/03.internet-gateway.png
+  
 - Security Group configuration.
 - EC2 instances.
 - Application Load Balancer.
 - Auto Scaling Group.
 - Successful application access.
+
+  
+
 
 ## Project Folder Structure
 
