@@ -85,29 +85,31 @@ The Flask application is containerized using Docker and deployed on EC2 instance
 
 ### 2. NAT Gateway and Internet Gateway
 
-![NAT Gateway](screenshots/01.public-route-table.png)
+![NAT Gateway](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/05.nat-gateway.png)
 
-![Internet Gateway](screenshots/REPLACE_WITH_IGW_FILENAME.png)
+![Internet Gateway](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/03.internet-gateway.png)
 
 ### 3. Security Group Configuration
 
-![Security Group Configuration](screenshots/REPLACE_WITH_SECURITY_GROUP_FILENAME.png)
+![Security Group Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/6.Security-groups/1.app-security-group.png)
+![Security Group Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/6.Security-groups/2.alb-security-group.png)
+![Security Group Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/6.Security-groups/3.rds-security-group.png)
 
 ### 4. EC2 Instances
 
-![EC2 Instances](screenshots/REPLACE_WITH_EC2_FILENAME.png)
+![EC2 Instances](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/11.Running-ec2-instances.png)
 
 ### 5. Application Load Balancer
 
-![Application Load Balancer](screenshots/REPLACE_WITH_ALB_FILENAME.png)
+![Application Load Balancer](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/8.application-loadBL.png)
 
 ### 6. Auto Scaling Group
 
-![Auto Scaling Group](screenshots/REPLACE_WITH_ASG_FILENAME.png)
+![Auto Scaling Group](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/10.auto-scaling-group.png)
 
 ### 7. Successful Application Access
 
-![Application Running Successfully](screenshots/REPLACE_WITH_APPLICATION_FILENAME.png)  
+![Application Running Successfully](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/14.application-output.png)  
 
 
 ## Project Folder Structure
