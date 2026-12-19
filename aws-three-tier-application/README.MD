@@ -80,8 +80,8 @@ The Flask application is containerized using Docker and deployed on EC2 instance
 ### 1. Route Table Configuration
 
 ![Public Route Table Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/4.Route-tables/01.public-route-table.png)
-![Privat-app Route Table Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/4.Route-tables/02.public-route-table.png)
-![Private-db Route Table Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/4.Route-tables/03.public-route-table.png)
+![Privat-app Route Table Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/4.Route-tables/02-private-app-route-table.png)
+![Private-db Route Table Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/4.Route-tables/03-private-db-route-table.png)
 
 ### 2. NAT Gateway and Internet Gateway
 
