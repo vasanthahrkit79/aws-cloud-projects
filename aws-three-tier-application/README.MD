@@ -10,7 +10,7 @@ The Flask application is containerized using Docker and deployed on EC2 instance
 
 ## Architecture Diagram
 
-![AWS Three-Tier Architecture](architecture/aws-three-tier-architecture.png)
+![AWS Three-Tier Architecture](aws-three-tier-application/architecture/three-tier-architecture.png)
 
 ## AWS Services Used
 
