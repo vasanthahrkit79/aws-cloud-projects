@@ -69,26 +69,43 @@ The Flask application is containerized using Docker and deployed on EC2 instance
 - Used AWS Systems Manager for secure EC2 management.
 - Deployed application instances in private subnets.
 
-## Screenshots
 
-The `screenshots/` directory contains implementation and testing screenshots, including:
+## AWS Infrastructure Screenshots
 
-- VPC and subnet configuration.
+### 1. VPC and subnet configuration.
+
   ![VPC](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/01.vpc-created.png)
- 
-  
-- Route table configuration.
-  
-  
-- NAT Gateway and Internet Gateway.
-  
-- Security Group configuration.
-- EC2 instances.
-- Application Load Balancer.
-- Auto Scaling Group.
-- Successful application access.
+  ![subnet](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/screenshots/02.subnets-created.png)
 
-  
+### 1. Route Table Configuration
+
+![Route Table Configuration](screenshots/REPLACE_WITH_ROUTE_TABLE_FILENAME.png)
+
+### 2. NAT Gateway and Internet Gateway
+
+![NAT Gateway](screenshots/REPLACE_WITH_NAT_GATEWAY_FILENAME.png)
+
+![Internet Gateway](screenshots/REPLACE_WITH_IGW_FILENAME.png)
+
+### 3. Security Group Configuration
+
+![Security Group Configuration](screenshots/REPLACE_WITH_SECURITY_GROUP_FILENAME.png)
+
+### 4. EC2 Instances
+
+![EC2 Instances](screenshots/REPLACE_WITH_EC2_FILENAME.png)
+
+### 5. Application Load Balancer
+
+![Application Load Balancer](screenshots/REPLACE_WITH_ALB_FILENAME.png)
+
+### 6. Auto Scaling Group
+
+![Auto Scaling Group](screenshots/REPLACE_WITH_ASG_FILENAME.png)
+
+### 7. Successful Application Access
+
+![Application Running Successfully](screenshots/REPLACE_WITH_APPLICATION_FILENAME.png)  
 
 
 ## Project Folder Structure
