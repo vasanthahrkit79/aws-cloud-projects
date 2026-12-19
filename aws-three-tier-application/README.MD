@@ -10,7 +10,7 @@ The Flask application is containerized using Docker and deployed on EC2 instance
 
 ## Architecture Diagram
 
-![AWS Three-Tier Architecture](aws-three-tier-application/architecture/three-tier-architecture.png)
+![AWS Three-Tier Architecture](https://github.com/vasanthahrkit79/aws-cloud-projects/blob/main/aws-three-tier-application/architecture/three-tier-architecture.png)
 
 ## AWS Services Used
 
@@ -79,7 +79,7 @@ The Flask application is containerized using Docker and deployed on EC2 instance
 
 ### 1. Route Table Configuration
 
-![Route Table Configuration](screenshots/REPLACE_WITH_ROUTE_TABLE_FILENAME.png)
+![Route Table Configuration](https://github.com/vasanthahrkit79/aws-cloud-projects/tree/main/aws-three-tier-application/screenshots/4.Route-tables)
 
 ### 2. NAT Gateway and Internet Gateway
 
